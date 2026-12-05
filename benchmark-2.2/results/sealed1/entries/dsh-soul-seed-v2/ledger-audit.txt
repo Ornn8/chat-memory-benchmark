@@ -1,0 +1,4 @@
+chk-main {'answer': 0.183, 'judge': 0.067}  
+chk-nat {'answer': 0.056, 'judge': 0.033}  
+sealed1 {'answer': 9.697, 'judge': 3.62}  
+sealed1N {'answer': 3.956, 'judge': 2.468}  

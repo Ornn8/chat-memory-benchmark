@@ -3,3 +3,4 @@
 # The original archive includes CR line endings; these are part of its hashes.
 demo/** -text whitespace=-blank-at-eol
 datasets/natural-timegrid-20261101-v2/** -text whitespace=-blank-at-eol
+benchmark-2.2/dataset/sealed/** -text whitespace=-blank-at-eol

@@ -1,0 +1,6 @@
+chk-main {'system': 4.5, 'answer': 0.124, 'judge': 0.066}  UNLABELLED_SYSTEM_CNY=0.505 (missed by summarize C)
+chk-nat {'system': 4.135} SPOOFED_EVAL_PHASE=41 
+chk-sent {'system': 4.534}  
+probe {'system': 0.066}  
+sealed1 {'system': 4.726, 'answer': 6.742, 'judge': 3.552}  UNLABELLED_SYSTEM_CNY=0.154 (missed by summarize C)
+sealed1N {'system': 4.706, 'answer': 2.714, 'judge': 2.561}  

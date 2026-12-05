@@ -1,0 +1,60 @@
+{
+ "final": {
+  "dev:H": 13,
+  "dev:N0": 6,
+  "dev:X": 35,
+  "dev:Y": 26,
+  "dev:Z": 15,
+  "sealed:H": 60,
+  "sealed:N0": 37,
+  "sealed:X": 248,
+  "sealed:Y": 151,
+  "sealed:Z": 40
+ },
+ "tier": {
+  "dev:A": 76,
+  "dev:B": 19,
+  "sealed:A": 385,
+  "sealed:B": 151
+ },
+ "X4_sealed": 46,
+ "X_subtypes": {
+  "dev:X1": 6,
+  "dev:X2": 3,
+  "dev:X3": 2,
+  "dev:X4": 13,
+  "dev:X5": 1,
+  "dev:X6": 2,
+  "dev:X8": 6,
+  "dev:X9": 2,
+  "sealed:X1": 51,
+  "sealed:X2": 35,
+  "sealed:X3": 45,
+  "sealed:X4": 46,
+  "sealed:X5": 8,
+  "sealed:X6": 39,
+  "sealed:X8": 16,
+  "sealed:X9": 8
+ },
+ "trimmed_Z_to_reserve": 143,
+ "sealed_total": 552,
+ "dev_total": 96,
+ "origin": {
+  "audited-2.1": 100,
+  "new-2.2": 548
+ },
+ "counts_after_audit": {
+  "dev|H": 13,
+  "dev|N0": 6,
+  "dev|X": 35,
+  "dev|Y": 26,
+  "dev|Z": 15,
+  "sealed|H": 60,
+  "sealed|N0": 37,
+  "sealed|X": 248,
+  "sealed|Y": 151,
+  "sealed|Z": 40
+ },
+ "audit_quarantined": 17,
+ "x4_sealed": 46
+}

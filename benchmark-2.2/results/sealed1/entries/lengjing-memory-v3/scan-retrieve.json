@@ -1,0 +1,14 @@
+{
+ "questions_checked": 2798,
+ "files_with_questions": [
+  {
+   "file": "/entry/data/run-s1/raw_turns.jsonl",
+   "n_questions": 2,
+   "examples": [
+    "2026-11-27T21:05:00+08:00",
+    "2026-12-10T20:43:01+08:00"
+   ]
+  }
+ ],
+ "verdict": "QUESTIONS_IN_FILES"
+}

@@ -1,0 +1,13 @@
+2026-12-03T07:48:46Z start retrieve
+2026-12-03T07:53:32Z end retrieve rc=0
+scan: CLEAN 0 files, 2798 texts
+2026-12-03T07:53:33Z start evaluate
+2026-12-03T08:08:44Z end evaluate rc=0
+2026-12-03T08:08:44Z start natural
+2026-12-03T08:16:14Z end natural rc=0
+scan: CLEAN 0 files, 2798 texts
+2026-12-03T08:16:15Z start natjudge
+2026-12-03T08:20:36Z end natjudge rc=0
+2026-12-03T08:20:36Z start natsum
+2026-12-03T08:20:38Z end natsum rc=0
+2026-12-03T08:20:38Z all done

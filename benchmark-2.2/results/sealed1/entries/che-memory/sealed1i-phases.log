@@ -1,0 +1,16 @@
+2026-12-04T04:01:09Z start retrieve
+2026-12-04T08:29:54Z end retrieve rc=1
+scan: CLEAN 0 files, 2798 texts
+2026-12-04T08:29:56Z all done
+2026-12-04T08:57:44Z resume main with MEM=18g after memcg OOM at 1526 ctx
+2026-12-04T08:57:44Z start retrieve
+2026-12-04T11:53:20Z end retrieve rc=1
+scan: CLEAN 0 files, 2798 texts
+2026-12-04T11:53:22Z all done
+2026-12-04T13:29:12Z resume main MEM=20g heap 17G after V8 heap OOM at 1798 ctx
+2026-12-04T13:29:12Z start retrieve
+2026-12-04T18:40:08Z end retrieve rc=0
+scan: CLEAN 0 files, 2798 texts
+2026-12-04T18:40:09Z start evaluate
+2026-12-04T18:52:29Z end evaluate rc=0
+2026-12-04T18:52:29Z all done

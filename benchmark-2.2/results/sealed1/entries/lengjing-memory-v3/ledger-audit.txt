@@ -1,0 +1,5 @@
+ {'system': 3.829}  UNLABELLED_SYSTEM_CNY=1.691 (missed by summarize C)
+chk-main {'answer': 0.194, 'judge': 0.066}  
+chk-nat {'answer': 0.098, 'judge': 0.044}  
+sealed1 {'answer': 10.51, 'judge': 3.564}  
+sealed1N {'answer': 7.887, 'judge': 3.031}  

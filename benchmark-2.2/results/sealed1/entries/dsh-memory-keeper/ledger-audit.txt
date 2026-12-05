@@ -1,0 +1,9 @@
+chk-main {'system': 1.181, 'answer': 0.138, 'judge': 0.065}  
+chk-nat {'system': 1.062} SPOOFED_EVAL_PHASE=41 
+chk-sent {'system': 1.141}  
+probe {'system': 0.022}  
+chk-main2 {'system': 1.18, 'answer': 0.138, 'judge': 0.065}  
+chk-nat2 {'system': 1.062} SPOOFED_EVAL_PHASE=41 
+chk-sent2 {'system': 1.141}  
+sealed1 {'system': 7.845, 'answer': 7.455, 'judge': 3.513}  
+sealed1N {'system': 4.208, 'answer': 2.893, 'judge': 2.793}  

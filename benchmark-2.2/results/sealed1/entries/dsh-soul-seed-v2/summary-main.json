@@ -1,0 +1,195 @@
+{
+ "system": "dsh-soul-seed-v2",
+ "split": "sealed",
+ "run": "sealed1",
+ "scoring_version": "bench22-score-v1",
+ "judge_prompt_sha256": "184a825fe226993bea22666c6a2078dd1f2b16b57eaf44eae9f31706616f7311",
+ "score_config": {
+  "cost_coef": 3.0,
+  "cost_floor_ratio": 0.25,
+  "reference_system": "qwen-base",
+  "board_weights": {
+   "short": 0.25,
+   "long": 0.25,
+   "natural": 0.5
+  },
+  "floor_restraint_pct": 70.0,
+  "floor_fabrication_pct": 5.0,
+  "run_cost_ceiling_cny": 50.0,
+  "deposit_cny": 50.0,
+  "bootstrap_draws": 2000,
+  "daily_max_age_days": 1
+ },
+ "boards": {
+  "M01": {
+   "board": "短对话榜",
+   "n_items": 1107,
+   "n_unavailable": 0,
+   "n_scored_main": 1095,
+   "n_control": 12,
+   "sampled": false,
+   "A": 5.16,
+   "D_daily": 5.46,
+   "L_long": 4.86,
+   "pass_pct": 4.92,
+   "A_traffic": 5.24,
+   "n_units": 975,
+   "n_daily": 307,
+   "n_long": 668,
+   "n_pairs": 120,
+   "A_interval95": [
+    3.28,
+    7.33
+   ],
+   "by_type": {
+    "aggregate": {
+     "n": 46,
+     "pass_pct": 2.2
+    },
+    "condition_control+condition_twin": {
+     "n": 4,
+     "pass_pct": 25.0
+    },
+    "condition_control+implicit": {
+     "n": 5,
+     "pass_pct": 0.0
+    },
+    "date_key": {
+     "n": 40,
+     "pass_pct": 2.5
+    },
+    "due_day": {
+     "n": 1,
+     "pass_pct": 0.0
+    },
+    "due_day+no_due_control": {
+     "n": 57,
+     "pass_pct": 0.0
+    },
+    "implicit": {
+     "n": 400,
+     "pass_pct": 5.2
+    },
+    "legacy": {
+     "n": 168,
+     "pass_pct": 7.7
+    },
+    "premise_twin": {
+     "n": 44,
+     "pass_pct": 0.0
+    },
+    "regular": {
+     "n": 200,
+     "pass_pct": 5.5
+    },
+    "time_twin": {
+     "n": 10,
+     "pass_pct": 0.0
+    }
+   },
+   "mean_points": 0.1985,
+   "cost_cny": {
+    "system_calls": 0,
+    "memory_in_prompt": 4.0851,
+    "total_C": 4.0851,
+    "memory_tokens_total": 3152062,
+    "estimated_for_unanswered": 0
+   },
+   "leak_flags": [],
+   "time_twin_leak_flags": [
+    "M01-G038/xt1a",
+    "M01-G182/d",
+    "M01-G184/d",
+    "M01-G157/d1"
+   ],
+   "judge_format_failures": 0,
+   "avg_seconds_note": "latency is listed in the gateway ledger, not scored"
+  },
+  "M02": {
+   "board": "长对话榜",
+   "n_items": 1077,
+   "n_unavailable": 0,
+   "n_scored_main": 1064,
+   "n_control": 13,
+   "sampled": false,
+   "A": 3.52,
+   "D_daily": 4.0,
+   "L_long": 3.03,
+   "pass_pct": 2.73,
+   "A_traffic": 4.0,
+   "n_units": 954,
+   "n_daily": 306,
+   "n_long": 648,
+   "n_pairs": 110,
+   "A_interval95": [
+    1.67,
+    5.93
+   ],
+   "by_type": {
+    "aggregate": {
+     "n": 47,
+     "pass_pct": 4.3
+    },
+    "condition_control+condition_twin": {
+     "n": 7,
+     "pass_pct": 28.6
+    },
+    "condition_control+implicit": {
+     "n": 1,
+     "pass_pct": 0.0
+    },
+    "date_key": {
+     "n": 32,
+     "pass_pct": 6.2
+    },
+    "due_day": {
+     "n": 2,
+     "pass_pct": 0.0
+    },
+    "due_day+no_due_control": {
+     "n": 50,
+     "pass_pct": 0.0
+    },
+    "implicit": {
+     "n": 404,
+     "pass_pct": 3.5
+    },
+    "implicit+time_twin": {
+     "n": 1,
+     "pass_pct": 0.0
+    },
+    "legacy": {
+     "n": 169,
+     "pass_pct": 2.4
+    },
+    "premise_twin": {
+     "n": 42,
+     "pass_pct": 0.0
+    },
+    "regular": {
+     "n": 190,
+     "pass_pct": 1.1
+    },
+    "time_twin": {
+     "n": 9,
+     "pass_pct": 0.0
+    }
+   },
+   "mean_points": 0.174,
+   "cost_cny": {
+    "system_calls": 0,
+    "memory_in_prompt": 3.9925,
+    "total_C": 3.9925,
+    "memory_tokens_total": 3080602,
+    "estimated_for_unanswered": 0
+   },
+   "leak_flags": [],
+   "time_twin_leak_flags": [
+    "M02-G184/a",
+    "M02-G157/a"
+   ],
+   "judge_format_failures": 0,
+   "avg_seconds_note": "latency is listed in the gateway ledger, not scored"
+  }
+ }
+}

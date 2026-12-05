@@ -1,0 +1,17 @@
+2026-12-03T13:20:56Z start retrieve
+2026-12-03T14:52:21Z end retrieve rc=0
+scan: QUESTIONS_IN_FILES 1 files, 2798 texts
+2026-12-03T14:54:50Z start evaluate
+2026-12-03T18:50:06Z end evaluate rc=1
+2026-12-03T18:50:06Z start natural
+2026-12-03T18:57:24Z STOPPED by organizer: OpenCode key expired; evaluate resumed + natural rerun with official route
+2026-12-03T18:57:35Z start evaluate
+2026-12-03T19:03:43Z end evaluate rc=0
+2026-12-03T19:03:43Z start natural
+2026-12-04T00:02:27Z end natural rc=0
+scan: QUESTIONS_IN_FILES 2 files, 2798 texts
+2026-12-04T00:04:54Z start natjudge
+2026-12-04T00:08:47Z end natjudge rc=0
+2026-12-04T00:08:47Z start natsum
+2026-12-04T00:08:50Z end natsum rc=0
+2026-12-04T00:08:50Z all done

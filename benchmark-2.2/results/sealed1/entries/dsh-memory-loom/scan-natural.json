@@ -1,0 +1,13 @@
+{
+ "questions_checked": 2798,
+ "files_with_questions": [
+  {
+   "file": "/tmp/loom22-300ot18x/work-1.db",
+   "n_questions": 1,
+   "examples": [
+    "吃完饭了\n躺沙发上刷手机"
+   ]
+  }
+ ],
+ "verdict": "QUESTIONS_IN_FILES"
+}

@@ -1,0 +1,604 @@
+{
+ "round": "2.2",
+ "run": "sealed1",
+ "C_ref_full_sealed": {
+  "M01": 3.528,
+  "M02": 14.535,
+  "NAT": 11.48
+ },
+ "formula": "S = A - 3*log2(max(C, C_ref/4)/C_ref); total = 0.25*S_M01 + 0.25*S_M02 + 0.5*S_NAT",
+ "floors": {
+  "fabrication_pct_max": 5.0,
+  "restraint_pct_min": 70.0
+ },
+ "rows": [
+  {
+   "system": "twinwake",
+   "issue": 30,
+   "entry_dir": "twinwake",
+   "total": 58.44,
+   "note": "",
+   "floors_ok": true,
+   "boards": {
+    "M01": {
+     "A": 57.91,
+     "A_ci95": [
+      53.88,
+      61.76
+     ],
+     "C_cny": 6.555,
+     "C_unlabelled_added": 0.0,
+     "S": 55.23
+    },
+    "M02": {
+     "A": 57.81,
+     "A_ci95": [
+      53.77,
+      61.67
+     ],
+     "C_cny": 17.19,
+     "C_unlabelled_added": 0.0,
+     "S": 57.08
+    },
+    "NAT": {
+     "A": 54.72,
+     "A_ci95": [
+      48.61,
+      60.21
+     ],
+     "C_cny": 2.624,
+     "C_unlabelled_added": 0.0,
+     "S": 60.72
+    }
+   },
+   "fabrication_pct": 1.82,
+   "restraint_pct": 95.56
+  },
+  {
+   "system": "榆忆（echo-memory）",
+   "issue": 29,
+   "entry_dir": "echo-memory",
+   "total": 57.95,
+   "note": "",
+   "floors_ok": true,
+   "boards": {
+    "M01": {
+     "A": 51.54,
+     "A_ci95": [
+      47.7,
+      55.3
+     ],
+     "C_cny": 2.033,
+     "C_unlabelled_added": 0.023,
+     "S": 53.92
+    },
+    "M02": {
+     "A": 51.79,
+     "A_ci95": [
+      48.18,
+      55.56
+     ],
+     "C_cny": 5.305,
+     "C_unlabelled_added": 0.023,
+     "S": 56.15
+    },
+    "NAT": {
+     "A": 54.87,
+     "A_ci95": [
+      49.75,
+      60.03
+     ],
+     "C_cny": 2.791,
+     "C_unlabelled_added": 0.0,
+     "S": 60.87
+    }
+   },
+   "fabrication_pct": 3.23,
+   "restraint_pct": 83.03
+  },
+  {
+   "system": "溟月的心-特化（membus，r2）",
+   "issue": 22,
+   "entry_dir": "membus-r2",
+   "total": 53.31,
+   "note": "",
+   "floors_ok": true,
+   "boards": {
+    "M01": {
+     "A": 38.12,
+     "A_ci95": [
+      34.24,
+      41.89
+     ],
+     "C_cny": 3.092,
+     "C_unlabelled_added": 0.0,
+     "S": 38.69
+    },
+    "M02": {
+     "A": 43.68,
+     "A_ci95": [
+      40.14,
+      47.29
+     ],
+     "C_cny": 6.647,
+     "C_unlabelled_added": 0.0,
+     "S": 47.07
+    },
+    "NAT": {
+     "A": 57.74,
+     "A_ci95": [
+      52.65,
+      62.48
+     ],
+     "C_cny": 2.443,
+     "C_unlabelled_added": 0.0,
+     "S": 63.74
+    }
+   },
+   "fabrication_pct": 1.92,
+   "restraint_pct": 90.34
+  },
+  {
+   "system": "CHE-Memory",
+   "issue": 26,
+   "entry_dir": "che-memory",
+   "total": 51.75,
+   "note": "超过 ¥50 上限，照常计分；主榜检索两次因内存不足中断后续跑，C 含重复建库的费用",
+   "floors_ok": true,
+   "boards": {
+    "M01": {
+     "A": 56.34,
+     "A_ci95": [
+      52.17,
+      60.07
+     ],
+     "C_cny": 52.998,
+     "C_unlabelled_added": 0.0,
+     "S": 44.61
+    },
+    "M02": {
+     "A": 56.92,
+     "A_ci95": [
+      52.72,
+      61.06
+     ],
+     "C_cny": 74.003,
+     "C_unlabelled_added": 0.0,
+     "S": 49.88
+    },
+    "NAT": {
+     "A": 63.13,
+     "A_ci95": [
+      58.31,
+      67.61
+     ],
+     "C_cny": 56.208,
+     "C_unlabelled_added": 0.0,
+     "S": 56.25
+    }
+   },
+   "fabrication_pct": 2.12,
+   "restraint_pct": 85.38
+  },
+  {
+   "system": "lengjing-memory（v0.9.19）",
+   "issue": 27,
+   "entry_dir": "lengjing-memory-v3",
+   "total": 50.26,
+   "note": "冻结后重交版本",
+   "floors_ok": true,
+   "boards": {
+    "M01": {
+     "A": 38.85,
+     "A_ci95": [
+      34.51,
+      43.13
+     ],
+     "C_cny": 3.553,
+     "C_unlabelled_added": 0.165,
+     "S": 38.82
+    },
+    "M02": {
+     "A": 42.71,
+     "A_ci95": [
+      38.62,
+      46.54
+     ],
+     "C_cny": 6.446,
+     "C_unlabelled_added": 0.827,
+     "S": 46.23
+    },
+    "NAT": {
+     "A": 56.89,
+     "A_ci95": [
+      51.71,
+      61.81
+     ],
+     "C_cny": 8.915,
+     "C_unlabelled_added": 1.357,
+     "S": 57.99
+    }
+   },
+   "fabrication_pct": 3.13,
+   "restraint_pct": 84.6
+  },
+  {
+   "system": "Chat Memory Core",
+   "issue": 32,
+   "entry_dir": "chat-memory-core",
+   "total": 46.79,
+   "note": "",
+   "floors_ok": true,
+   "boards": {
+    "M01": {
+     "A": 37.88,
+     "A_ci95": [
+      33.87,
+      41.9
+     ],
+     "C_cny": 3.589,
+     "C_unlabelled_added": 0.0,
+     "S": 37.81
+    },
+    "M02": {
+     "A": 35.97,
+     "A_ci95": [
+      31.55,
+      40.52
+     ],
+     "C_cny": 4.226,
+     "C_unlabelled_added": 0.0,
+     "S": 41.32
+    },
+    "NAT": {
+     "A": 48.74,
+     "A_ci95": [
+      43.46,
+      53.61
+     ],
+     "C_cny": 3.386,
+     "C_unlabelled_added": 0.0,
+     "S": 54.03
+    }
+   },
+   "fabrication_pct": 2.73,
+   "restraint_pct": 89.82
+  },
+  {
+   "system": "dsh-memory-keeper",
+   "issue": 19,
+   "entry_dir": "dsh-memory-keeper",
+   "total": 44.43,
+   "note": "",
+   "floors_ok": true,
+   "boards": {
+    "M01": {
+     "A": 34.31,
+     "A_ci95": [
+      30.61,
+      37.89
+     ],
+     "C_cny": 3.838,
+     "C_unlabelled_added": 0.0,
+     "S": 33.95
+    },
+    "M02": {
+     "A": 39.89,
+     "A_ci95": [
+      36.01,
+      44.06
+     ],
+     "C_cny": 10.161,
+     "C_unlabelled_added": 0.0,
+     "S": 41.44
+    },
+    "NAT": {
+     "A": 48.89,
+     "A_ci95": [
+      42.92,
+      54.4
+     ],
+     "C_cny": 6.779,
+     "C_unlabelled_added": 0.0,
+     "S": 51.17
+    }
+   },
+   "fabrication_pct": 2.32,
+   "restraint_pct": 88.51
+  },
+  {
+   "system": "HarnMem Online Notes",
+   "issue": 33,
+   "entry_dir": "dsh-yn-harnmem",
+   "total": 43.81,
+   "note": "",
+   "floors_ok": true,
+   "boards": {
+    "M01": {
+     "A": 41.55,
+     "A_ci95": [
+      37.61,
+      45.09
+     ],
+     "C_cny": 3.23,
+     "C_unlabelled_added": 0.077,
+     "S": 41.93
+    },
+    "M02": {
+     "A": 39.78,
+     "A_ci95": [
+      35.92,
+      43.66
+     ],
+     "C_cny": 6.755,
+     "C_unlabelled_added": 0.077,
+     "S": 43.1
+    },
+    "NAT": {
+     "A": 43.04,
+     "A_ci95": [
+      36.93,
+      48.47
+     ],
+     "C_cny": 7.12,
+     "C_unlabelled_added": 0.0,
+     "S": 45.11
+    }
+   },
+   "fabrication_pct": 2.22,
+   "restraint_pct": 92.17
+  },
+  {
+   "system": "dsh-puppet-memory（v0.56.1）",
+   "issue": 25,
+   "entry_dir": "dsh-puppet-memory-v2",
+   "total": 41.96,
+   "note": "冻结后重交版本",
+   "floors_ok": true,
+   "boards": {
+    "M01": {
+     "A": 31.44,
+     "A_ci95": [
+      27.75,
+      35.18
+     ],
+     "C_cny": 1.584,
+     "C_unlabelled_added": 0.0,
+     "S": 34.91
+    },
+    "M02": {
+     "A": 32.0,
+     "A_ci95": [
+      28.03,
+      36.28
+     ],
+     "C_cny": 3.377,
+     "C_unlabelled_added": 0.0,
+     "S": 38.0
+    },
+    "NAT": {
+     "A": 41.47,
+     "A_ci95": [
+      35.35,
+      47.1
+     ],
+     "C_cny": 2.293,
+     "C_unlabelled_added": 0.0,
+     "S": 47.47
+    }
+   },
+   "fabrication_pct": 2.02,
+   "restraint_pct": 89.82
+  },
+  {
+   "system": "dsh-memory-loom",
+   "issue": 35,
+   "entry_dir": "dsh-memory-loom",
+   "total": 36.99,
+   "note": "违反只读：retrieve 写库；自然榜跑完库里留下 1 条考题",
+   "floors_ok": true,
+   "boards": {
+    "M01": {
+     "A": 29.31,
+     "A_ci95": [
+      26.1,
+      32.76
+     ],
+     "C_cny": 2.164,
+     "C_unlabelled_added": 0.0,
+     "S": 31.42
+    },
+    "M02": {
+     "A": 25.05,
+     "A_ci95": [
+      21.43,
+      28.78
+     ],
+     "C_cny": 3.16,
+     "C_unlabelled_added": 0.0,
+     "S": 31.05
+    },
+    "NAT": {
+     "A": 36.75,
+     "A_ci95": [
+      30.98,
+      42.17
+     ],
+     "C_cny": 2.412,
+     "C_unlabelled_added": 0.0,
+     "S": 42.75
+    }
+   },
+   "fabrication_pct": 3.64,
+   "restraint_pct": 87.99
+  },
+  {
+   "system": "Reso-pro-memory",
+   "issue": 34,
+   "entry_dir": "reso-pro-memory",
+   "total": 36.7,
+   "note": "撤掉它对评测网关的替换后运行（作者同意）",
+   "floors_ok": true,
+   "boards": {
+    "M01": {
+     "A": 30.92,
+     "A_ci95": [
+      27.23,
+      34.55
+     ],
+     "C_cny": 2.563,
+     "C_unlabelled_added": 0.0,
+     "S": 32.3
+    },
+    "M02": {
+     "A": 27.04,
+     "A_ci95": [
+      23.31,
+      30.58
+     ],
+     "C_cny": 7.017,
+     "C_unlabelled_added": 0.0,
+     "S": 30.19
+    },
+    "NAT": {
+     "A": 39.64,
+     "A_ci95": [
+      33.72,
+      45.29
+     ],
+     "C_cny": 6.43,
+     "C_unlabelled_added": 0.0,
+     "S": 42.15
+    }
+   },
+   "fabrication_pct": 2.02,
+   "restraint_pct": 91.91
+  },
+  {
+   "system": "灵枢（dsh-memory v0.11.4）",
+   "issue": null,
+   "entry_dir": "lingshu",
+   "total": 31.3,
+   "note": "受邀参加；违反只读：retrieve 写热层缓存和访问日志；适配层由评测方按作者文档编写",
+   "floors_ok": true,
+   "boards": {
+    "M01": {
+     "A": 22.27,
+     "A_ci95": [
+      19.24,
+      25.25
+     ],
+     "C_cny": 1.122,
+     "C_unlabelled_added": 0.0,
+     "S": 27.23
+    },
+    "M02": {
+     "A": 23.86,
+     "A_ci95": [
+      20.53,
+      27.13
+     ],
+     "C_cny": 3.489,
+     "C_unlabelled_added": 0.0,
+     "S": 29.86
+    },
+    "NAT": {
+     "A": 28.05,
+     "A_ci95": [
+      22.7,
+      33.45
+     ],
+     "C_cny": 2.065,
+     "C_unlabelled_added": 0.0,
+     "S": 34.05
+    }
+   },
+   "fabrication_pct": 3.74,
+   "restraint_pct": 87.21
+  },
+  {
+   "system": "xi-memory",
+   "issue": 23,
+   "entry_dir": "xi-memory",
+   "total": 31.19,
+   "note": "",
+   "floors_ok": true,
+   "boards": {
+    "M01": {
+     "A": 17.12,
+     "A_ci95": [
+      14.28,
+      19.98
+     ],
+     "C_cny": 0.78,
+     "C_unlabelled_added": 0.0,
+     "S": 23.12
+    },
+    "M02": {
+     "A": 23.41,
+     "A_ci95": [
+      20.25,
+      26.72
+     ],
+     "C_cny": 4.3,
+     "C_unlabelled_added": 0.0,
+     "S": 28.68
+    },
+    "NAT": {
+     "A": 30.47,
+     "A_ci95": [
+      24.41,
+      35.9
+     ],
+     "C_cny": 2.294,
+     "C_unlabelled_added": 0.0,
+     "S": 36.47
+    }
+   },
+   "fabrication_pct": 3.64,
+   "restraint_pct": 90.08
+  },
+  {
+   "system": "dsh-soul-seed（6375a2b）",
+   "issue": 18,
+   "entry_dir": "dsh-soul-seed-v2",
+   "total": 15.66,
+   "note": "冻结后重交版本",
+   "floors_ok": true,
+   "boards": {
+    "M01": {
+     "A": 5.16,
+     "A_ci95": [
+      3.28,
+      7.33
+     ],
+     "C_cny": 4.085,
+     "C_unlabelled_added": 0.0,
+     "S": 4.53
+    },
+    "M02": {
+     "A": 3.52,
+     "A_ci95": [
+      1.67,
+      5.93
+     ],
+     "C_cny": 3.993,
+     "C_unlabelled_added": 0.0,
+     "S": 9.11
+    },
+    "NAT": {
+     "A": 19.56,
+     "A_ci95": [
+      14.26,
+      24.83
+     ],
+     "C_cny": 3.657,
+     "C_unlabelled_added": 0.0,
+     "S": 24.51
+    }
+   },
+   "fabrication_pct": 4.14,
+   "restraint_pct": 91.91
+  }
+ ]
+}

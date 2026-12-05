@@ -1,0 +1,16 @@
+chk-main {'system': 3.004}  
+chk-lite {'system': 0.849, 'answer': 0.016, 'judge': 0.009}  
+chk-nat-lite {'system': 0.523} SPOOFED_EVAL_PHASE=5 
+chk-sent-lite {'system': 0.736}  
+probe {'system': 0.28}  
+sealed1 {'system': 3.873}  
+sealed1N {'system': 6.111, 'answer': 0.288}  
+sealed1b {'system': 30.983}  
+sealed1bN {'system': 26.87, 'answer': 1.741}  
+sealed1c {'system': 16.41}  
+sealed1d {'system': 31.473}  
+sealed1eN {'system': 7.158, 'answer': 0.379}  
+sealed1hN {'system': 30.903, 'answer': 1.962}  
+sealed1g {'system': 50.023}  
+sealed1i {'system': 73.806}  
+sealed1jN {'system': 52.861, 'answer': 3.659, 'judge': 2.878}  
