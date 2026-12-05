@@ -73,6 +73,7 @@
 | [DSH-DREAM v0.3.6](https://github.com/baiqieji-LuLu/DSH-DREAM) | baiqieji-LuLu | **624 / 714** · 作者自测 · **未复核** · 判分：deepseek-flash · 2026-11-10 · [材料](results/submissions/dsh-dream-v0.3.6/README.md) |
 | [dsh-rofm 1.5.5](https://github.com/wall1234567/dsh-rofm) | wall1234567 | **681 / 714** · 作者自测 · **未复核** · 判分：deepseek-flash A/B + 人工仲裁 · 2026-11-10 · [材料](results/submissions/dsh-rofm-1.5.5/README.md) |
 | [memory-system（AstrBot）](https://github.com/wuwugi/memory-system) | wuwugi | **522 / 714** · 作者自测 · **未复核** · 判分：deepseek-chat · 2026-11-10 · [材料](results/submissions/memory-system-astrbot-2026-11-10/README.md) |
+| [dsh-jiyiti-memory（记忆体）](https://github.com/GuyeQiuchen/dsh-jiyiti-memory) | GuyeQiuchen | **628 / 714** · 作者自测 · **未复核** · 判分：DeepSeek 子代理（官方 judge-prompt）· 2026-12-05 · **无向量 / 纯关键词 bm25** · [材料](results/submissions/dsh-jiyiti-memory-20261205/README.md) |
 
 ## 许可与反馈
 
