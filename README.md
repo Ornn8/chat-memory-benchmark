@@ -10,22 +10,22 @@
 
 分数是计入成本后的 S；总分 = 短对话 25% + 长对话 25% + 自然用记忆 50%。
 
-| # | 系统 | 总分 | 短对话 | 长对话 | 自然用记忆 | 备注 |
-|---|---|---:|---:|---:|---:|---|
-| 1 | twinwake | **58.4** | 55.2 | 57.1 | 60.7 |  |
-| 2 | 榆忆（echo-memory） | **58.0** | 53.9 | 56.1 | 60.9 |  |
-| 3 | 溟月的心-特化（membus，r2） | **53.3** | 38.7 | 47.1 | 63.7 |  |
-| 4 | CHE-Memory | **51.8** | 44.6 | 49.9 | 56.2 | 超过 ¥50 上限，照常计分 |
-| 5 | lengjing-memory（v0.9.19） | **50.3** | 38.8 | 46.2 | 58.0 | 冻结后重交版本 |
-| 6 | Chat Memory Core | **46.8** | 37.8 | 41.3 | 54.0 |  |
-| 7 | dsh-memory-keeper | **44.4** | 34.0 | 41.4 | 51.2 |  |
-| 8 | HarnMem Online Notes | **43.8** | 41.9 | 43.1 | 45.1 |  |
-| 9 | dsh-puppet-memory（v0.56.1） | **42.0** | 34.9 | 38.0 | 47.5 | 冻结后重交版本 |
-| 10 | dsh-memory-loom | **37.0** | 31.4 | 31.1 | 42.8 | 违反只读规则 |
-| 11 | Reso-pro-memory | **36.7** | 32.3 | 30.2 | 42.1 |  |
-| 12 | 灵枢（dsh-memory v0.11.4） | **31.3** | 27.2 | 29.9 | 34.0 | 受邀参加；违反只读规则 |
-| 13 | xi-memory | **31.2** | 23.1 | 28.7 | 36.5 |  |
-| 14 | dsh-soul-seed（6375a2b） | **15.7** | 4.5 | 9.1 | 24.5 | 冻结后重交版本 |
+| # | 系统（仓库） | 参赛版本 | 总分 | 短对话 | 长对话 | 自然用记忆 | 备注 |
+|---|---|---|---:|---:|---:|---:|---|
+| 1 | [twinwake](https://github.com/azlanders/twinwake) | [`a702243`](https://github.com/azlanders/twinwake/tree/a7022432891bffa14298919f6352351e9294a961) | **58.4** | 55.2 | 57.1 | 60.7 |  |
+| 2 | [榆忆（echo-memory）](https://github.com/xxxnnn1231/echo-memory-bench22) | [`91436da`](https://github.com/xxxnnn1231/echo-memory-bench22/tree/91436dac17df6cca28db9679fed7a38b8341da94) | **58.0** | 53.9 | 56.1 | 60.9 |  |
+| 3 | [溟月的心-特化（membus，r2）](https://github.com/cherryblossom271/membus-bench22) | [`ee34e94`](https://github.com/cherryblossom271/membus-bench22/tree/ee34e9413d50f862e9f494dc5eedf53a11e33fd2) | **53.3** | 38.7 | 47.1 | 63.7 |  |
+| 4 | [CHE-Memory](https://github.com/Chengjiang7/CHE-Memory) | [`7c1ebc1`](https://github.com/Chengjiang7/CHE-Memory/tree/7c1ebc165d772e264727e53f60193093c53ac4ab) | **51.8** | 44.6 | 49.9 | 56.2 | 超过 ¥50 上限，照常计分 |
+| 5 | [lengjing-memory（v0.9.19）](https://github.com/YarXVI/lengjing-memory) | [`d632e95`](https://github.com/YarXVI/lengjing-memory/tree/d632e954c9d2a446c72c64eb7eb3f204db955087) | **50.3** | 38.8 | 46.2 | 58.0 | 冻结后重交版本 |
+| 6 | [Chat Memory Core](https://github.com/FcEdge/chat-memory-core) | [`e643641`](https://github.com/FcEdge/chat-memory-core/tree/e6436414d27550ec9ba22ef2c9f0468afb3cd17f) | **46.8** | 37.8 | 41.3 | 54.0 |  |
+| 7 | [dsh-memory-keeper](https://github.com/flywalker68/dsh-memory-keeper) | [`94d8f94`](https://github.com/flywalker68/dsh-memory-keeper/tree/94d8f949dad2f1ec545a584a744fc215981228cb) | **44.4** | 34.0 | 41.4 | 51.2 |  |
+| 8 | [HarnMem Online Notes](https://github.com/YueNing0327/dsh-yn-harnmem) | [`3938870`](https://github.com/YueNing0327/dsh-yn-harnmem/tree/3938870fcfe74ce1dc9769c2221fc36d815b5485) | **43.8** | 41.9 | 43.1 | 45.1 |  |
+| 9 | [dsh-puppet-memory（v0.56.1）](https://github.com/xingyueDanYang/dsh-puppet-memory) | [`bce0a08`](https://github.com/xingyueDanYang/dsh-puppet-memory/tree/bce0a088243d7d978089437e5435e63734c901aa) | **42.0** | 34.9 | 38.0 | 47.5 | 冻结后重交版本 |
+| 10 | [dsh-memory-loom](https://github.com/lingou-shao/dsh-memory-loom) | [`f14a265`](https://github.com/lingou-shao/dsh-memory-loom/tree/f14a26542017448ba600b6eb66f0e3897ba46bba) | **37.0** | 31.4 | 31.1 | 42.8 | 违反只读规则 |
+| 11 | [Reso-pro-memory](https://github.com/gmbgfya1/Reso-pro-memory) | [`f9d5c90`](https://github.com/gmbgfya1/Reso-pro-memory/tree/f9d5c90d97c4df2d8070e92b0c0c66060be7294f) | **36.7** | 32.3 | 30.2 | 42.1 |  |
+| 12 | [灵枢（dsh-memory v0.11.4）](https://github.com/FuRongJun-1999/dsh-memory) | [`4f30699`](https://github.com/FuRongJun-1999/dsh-memory/tree/4f30699b788e30c4b8de5b6949f6606b2b15b642) | **31.3** | 27.2 | 29.9 | 34.0 | 受邀参加；违反只读规则 |
+| 13 | [xi-memory](https://github.com/Awara18/xi-memory-bench) | [`97448b0`](https://github.com/Awara18/xi-memory-bench/tree/97448b07551fa0233675161b67bec153952c24cf) | **31.2** | 23.1 | 28.7 | 36.5 |  |
+| 14 | [dsh-soul-seed（6375a2b）](https://github.com/DGcoin0415/dsh-soul-seed) | [`6375a2b`](https://github.com/DGcoin0415/dsh-soul-seed/tree/6375a2b61d5a1ded07060854cafdae4a0355025a) | **15.7** | 4.5 | 9.1 | 24.5 | 冻结后重交版本 |
 
 参照：Qwen 基础方案总分 48.7（短 42.5，长 47.4，自然 52.5）。它只在约 300 题的抽样上跑过，和上表不是同一批题量，只作参考。
 
