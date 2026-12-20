@@ -85,6 +85,7 @@
 | [DSH-DREAM v0.3.6](https://github.com/baiqieji-LuLu/DSH-DREAM) | baiqieji-LuLu | **624 / 714** · 作者自测 · **未复核** · 判分：deepseek-flash · 2026-11-10 · [材料](results/submissions/dsh-dream-v0.3.6/README.md) |
 | [dsh-rofm 1.5.5](https://github.com/wall1234567/dsh-rofm) | wall1234567 | **681 / 714** · 作者自测 · **未复核** · 判分：deepseek-flash A/B + 人工仲裁 · 2026-11-10 · [材料](results/submissions/dsh-rofm-1.5.5/README.md) |
 | [memory-system（AstrBot）](https://github.com/wuwugi/memory-system) | wuwugi | **522 / 714** · 作者自测 · **未复核** · 判分：deepseek-chat · 2026-11-10 · [材料](results/submissions/memory-system-astrbot-2026-11-10/README.md) |
+| [Open Agent Memory（开发版）](https://github.com/rocke2020/open-agent-memory) | rocke2020 | **664 / 714**（原始记录 663 / 714，补齐 2 题判分） · 作者自测 · **未复核** · 判分：DeepSeek Flash · 2026-12-18 · [材料](results/submissions/open-agent-memory-2026-12-18/README.md) |
 
 ## 许可与反馈
 
